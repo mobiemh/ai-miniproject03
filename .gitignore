@@ -1,24 +1,15 @@
-# Python 가상환경
+# 모델 캐시, 가상환경과 로컬 백업
+.work/
 .venv/
-.vscode/
-
-# Python 캐시
+.venv_gpu/
 __pycache__/
-*.pyc
-
-# 로컬 환경변수
-.env
-
-# 모델 학습 결과
-checkpoints/
-# Jupyter 체크포인트
+*.py[cod]
 .ipynb_checkpoints/
+.DS_Store
+*.log
+*.pt
+*.safetensors
+/results/*.zip
+/results/*.pending
+/resume*.zip
 
-# 강사용 완성코드
-*_completion.ipynb
-# results/
-
-# 대용량 모델·원본 데이터·임베딩 캐시
-**/nlp_bert_mini/weights/
-**/nlp_bert_mini/data/raw/
-**/nlp_bert_mini/outputs/cache/
