@@ -1,0 +1,10 @@
+﻿문항 ID,세부 유형,정답,1차 후보,교사,번역,원문
+train-00599,extra_charge_on_statement,security,transaction,transaction,"오늘 계좌를 확인했는데, 제가 쓰지 않은 1파운드가 추가로 청구된 걸 봤어요.",I checked my account today and saw that I was charged an extra pound that I did not spend.
+train-00659,extra_charge_on_statement,security,transaction,transaction,명세서에 처리 중인 1파운드 청구가 있어요. 그 금액으로 구매한 적이 없으니 설명해 주세요.,A pending charge of 1L appears on my statement. Please explain as I have not made a purchase for that amount
+train-00699,extra_charge_on_statement,security,transaction,transaction,명세서에 이상한 1파운드 청구가 처리 중으로 나와요. 저는 1파운드짜리를 산 적이 없어요.,There is a strange 1£ charge that appears as pending on my statement. What's the cause for that? I haven't purchased anything for a pound.
+train-01481,lost_or_stolen_card,security,card,security,제 카드를 즉시 정지하는 방법을 알려주실 수 있나요?,Can you provide information for freezing my card immediately?
+train-03607,card_payment_not_recognised,security,transaction,transaction,제 카드에 알 수 없는 청구가 추가됐어요.,A random charge got added to my card
+train-04665,direct_debit_payment_not_recognised,security,transaction,security,이 출금은 제 거래가 아니에요. 어떻게 돈을 돌려받나요?,This debit is not my transcation. How do I get my money out back?
+train-06356,transaction_charged_twice,security,transaction,transaction,동창회 식당에서 카드로 결제했는데 같은 결제로 보이는 두 번째 청구가 있어요. 부정 결제된 금액을 돌려받을 수 있나요?,"Hello, I am a college student who I recently attended my high school reunion at a local restaurant. I paid with my credit card and now my transaction history reflects a second charge of the seemingly same payment. What could be the reason for this? Is there any way to have the fraudulent payment credited back onto my card?"
+train-06930,change_pin,security,card,security,제 PIN이 노출된 것 같아요. 어떻게 해야 하나요?,"I think my pin has been compromised, what do I do?"
+train-06951,change_pin,security,card,security,스페인 휴가 중에 누군가 제 PIN을 본 것 같아요. 스페인 ATM에서 바꿀 수 있나요?,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?"

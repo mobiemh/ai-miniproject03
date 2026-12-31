@@ -1,0 +1,16 @@
+{
+  "reference": "R1_e3",
+  "comparison": "R2_e3",
+  "hypothesis": "모델이 보안 항목 유형에 대한 학습이 부족했기때문이 원인이라고 본다. 학습한 데이터를 보면 모르는 소액 청구와 PIN 노출 문의가 transaction이나 card로 잘못 표시되어 있었다. 이 정답을 security로 교정하고 같은 유형을 추가하면 보안 누락 건수가 줄어들 것이다. ",
+  "success": "1차에서 보안 누락이 1건 초과되었으므로 8건 이하로 줄어야한다. 기존 성능이 유지되어야한다.",
+  "controls": "기존 모델 선택, 시드, 배치사이즈, 프롬프트는 유지하고 학습데이터가 잘못된 부분을 수정한다. 데이터가 잘못되면 어떤 조건을 바꾸어도 정확하지 않은 결과가 되기때문이다.",
+  "changes": {
+    "added": 10,
+    "removed": 10,
+    "relabeled": 9,
+    "order_changed": true
+  },
+  "settings": {},
+  "train2": "ecb38ce4b815e3dacef976c0eb029af4bddbe2e78b9023ec075b98a6288ccba1",
+  "distilled": false
+}

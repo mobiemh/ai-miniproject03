@@ -1,0 +1,36 @@
+﻿문항 ID,유형,정답,1차 후보,교사,번역,원문
+train-03484,모르는 카드 결제,security,security,transaction,명세서에 제가 모르는 가맹점에 결제한 것으로 나와요.,My statement indicates I made a payment to an unfamiliar merchant.
+train-03487,모르는 카드 결제,security,security,transaction,이 청구가 어디서 나온 건지 모르겠어요.,I don't understand where this charge came from.
+train-03495,모르는 카드 결제,security,security,transaction,명세서에 이상한 결제가 있어요.,I have an unusual payment in my statement
+train-03512,모르는 카드 결제,security,security,transaction,이 청구가 어디서 나온 건지 잘 모르겠어요.,I'm not sure where this charge came from.
+train-03526,모르는 카드 결제,security,security,transaction,제가 모르는 청구가 몇 건 있어요. 며칠 전 일이에요. 돌려받을 수 있나요? 카드를 해지해야 하나요?,There are some charges that I don't recognize. It happened days ago. Can I get these charges back? Should I cancel my card?
+train-03529,모르는 카드 결제,security,security,transaction,앱에 제가 모르는 결제가 있어요.,There's a payment in the app I don't recognize.
+train-03531,모르는 카드 결제,security,security,transaction,제가 모르는 카드 결제가 있어요.,There is a card payment I'm not familiar with.
+train-03552,모르는 카드 결제,security,security,transaction,명세서에 낯선 결제가 보여요.,I see an unfamiliar payment on my statement.
+train-03618,모르는 카드 결제,security,security,transaction,명세서에 제가 모르는 청구가 있어요.,I don't recognize a charge on my statement.
+train-03643,모르는 카드 결제,security,security,transaction,제가 하지 않은 청구가 있어요.,I have a charge I did not make.
+train-03647,모르는 카드 결제,security,security,transaction,제 카드에 모르는 청구가 있어요.,i dont recognize a charge on my card
+train-04533,카드 정보 도용,security,security,card,도난당한 카드의 대체 카드는 어떻게 주문하나요?,How do I order a replacement for stolen card?
+train-04639,모르는 자동이체,security,security,transaction,의심스러워 보이는 자동이체가 있어요.,There is a Direct Debit that looks suspicious.
+train-04640,모르는 자동이체,security,security,transaction,제가 승인하지 않았는데 왜 판매자가 제 계좌에서 돈을 빼 갔는지 알아봐 줄 수 있나요?,Is there a way for you to find out why my account was deducted from a seller when I didn't approve of it?
+train-04648,모르는 자동이체,security,security,transaction,앱에 허위 자동이체 결제가 보여요.,A false direct debit payment is showing in my app
+train-04659,모르는 자동이체,security,security,transaction,앱에 나오는 자동이체는 제가 한 게 아니니 환불해 주세요.,I need a refund on a direct debit that shows in the app because I did not make it.
+train-04687,모르는 자동이체,security,security,transaction,"제 계좌에 있어야 하는 건지 모르겠는 출금이 보이는데, 무슨 일인지 알아봐 줄 수 있나요?",Can you help me figure out what is going on with a debit payment that is showing up on my account I am not sure is suppose to be there.
+train-04689,모르는 자동이체,security,security,transaction,제가 하지 않은 출금 청구를 발견했어요.,I found a charge on my debit that I did not make.
+train-04697,모르는 자동이체,security,security,transaction,제 것이 아닌 자동이체가 보여요. 어떻게 돈을 돌려받나요?,I see a direct debit that isn't mine? How can I get my money back?
+train-04707,모르는 자동이체,security,security,transaction,몇 주 전에 제가 모르는 판매자가 제 계좌에서 거래를 했어요. 그런 거래가 없었던 게 확실하니 추적해서 확인해 주세요.,"Recently, a few weeks ago there was a transaction made on my account by some seller that I don't recognize. I am very certain that didn't happen and will like for you to trace back to make sure."
+train-04722,모르는 자동이체,security,security,transaction,제가 직접 하지 않은 자동이체를 처리하는 데 도움이 필요해요.,I need assistance addressing a direct debit that I did not do myself.
+train-04734,모르는 자동이체,security,security,transaction,이 자동이체 결제를 모르겠어요.,I can't recognise this Direct Debit payment.
+train-04736,모르는 자동이체,security,security,transaction,도와주세요! 계좌를 보다가 기억나지 않는 판매자와의 거래를 봤어요. 결제한 적이 없는 것 같은데 추적할 수 있나요?,"Please help! I was looking at my account and saw a transaction with a seller I don't remember. Is it possible for you to track the sale, because I really don't think I made a payment to them."
+train-04743,모르는 자동이체,security,security,transaction,예전 명세서를 보다가 제가 하지 않은 아주 큰 결제를 발견했어요. 몇 달 전 일인데 아직 이의 제기할 수 있나요?,"I just went through a old statement and noticed that a very large payment went through and i did not make it. It was from a few months ago, can I still dispute the payment?"
+train-04748,모르는 자동이체,security,security,transaction,2주쯤 전에 제가 모르는 판매자가 제 계좌에서 이상한 거래를 했어요. 확인해 주시겠어요?,There was a strange transaction made on my account a couple weeks ago by a seller I don't recognize. May you please check on this transaction for me.
+train-04751,모르는 자동이체,security,security,transaction,도와주세요! 앱에 기억나지 않는 자동이체가 있어요.,Help! In the app there is a direct debit that I don't remember.
+train-04758,모르는 자동이체,security,security,transaction,카드를 전혀 쓰지 않았는데 오늘 앱에 결제가 보여요. 환불해 주세요.,There's a payment showing in the app today even though I have not used my card at all. I want a refund.
+train-04766,모르는 자동이체,security,security,transaction,알 수 없는 청구가 있어요.,I have an unknown charge.
+train-04785,모르는 자동이체,security,security,transaction,제가 모르는 자동이체 청구가 있는데 어떻게 하나요?,"There is a direct debit charge that I don't recognize, what can I do?"
+train-04794,모르는 자동이체,security,security,transaction,2주쯤 전에 기억나지 않는 거래로 계좌에서 돈이 빠져나갔어요. 사기가 아닌지 거래를 추적할 수 있나요?,A couple weeks ago there was a debit taken from my account from a transaction I don't recall. Is it possible to trace this transaction to make sure I'm not being scammed?
+train-04799,모르는 자동이체,security,security,transaction,제 계좌에서 모르는 출금 결제가 청구됐어요.,My account was charged a debit payment I don't recognize.
+train-04803,모르는 자동이체,security,security,transaction,제가 승인하지 않은 자동이체 청구가 보여요.,I see a direct debit charge that I did not approve
+train-04806,모르는 자동이체,security,security,transaction,제가 설정하지 않은 자동이체가 있는데 어떻게 해야 하나요?,"There is a direct debit that I didn't set up, what should I do?"
+train-01523,카드 분실·도난,security,security,card,제 카드가 없어졌어요.,My card has gone missing.
+train-01535,카드 분실·도난,security,security,card,카드를 도난당해서 새 카드를 주문해야 해요.,I need to order a new card as my other one was stolen.

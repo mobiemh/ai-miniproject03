@@ -1,0 +1,32 @@
+{
+  "name": "R1",
+  "config": {
+    "method": "full",
+    "seed": 42,
+    "lr": 1e-05,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 3,
+    "gc": false
+  },
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "prompt": [
+    {
+      "role": "system",
+      "content": "You classify customer inquiries into exactly one of the following categories: security, card, transaction, account.\nRespond only with JSON in the following format: {\"label\": \"<category>\"}\nReplace <category> with exactly one of: security, card, transaction, account."
+    },
+    {
+      "role": "user",
+      "content": "<inquiry>"
+    }
+  ],
+  "prompt_id": "f2b7982e9980f573d4934a816fa0bd08770cf9577f7ed8e0845775d27ef04358",
+  "train_digest": "8d39fcd148ab66f5beae09701889f17e80b460ec167d26f0c8e5768a83ca1551",
+  "n": 3000,
+  "distribution": {
+    "transaction": 1837,
+    "card": 610,
+    "account": 291,
+    "security": 262
+  }
+}

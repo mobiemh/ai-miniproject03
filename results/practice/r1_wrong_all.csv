@@ -1,0 +1,40 @@
+﻿구분,문항 ID,세부 유형,정답,1차 후보,교사,번역,원문
+보안 누락,train-03607,card_payment_not_recognised,security,transaction,transaction,제 카드에 알 수 없는 청구가 추가됐어요.,A random charge got added to my card
+보안 누락,train-06930,change_pin,security,card,security,제 PIN이 노출된 것 같아요. 어떻게 해야 하나요?,"I think my pin has been compromised, what do I do?"
+보안 누락,train-06951,change_pin,security,card,security,스페인 휴가 중에 누군가 제 PIN을 본 것 같아서 바꿔야 해요. 스페인 ATM에서 바꿀 수 있나요?,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?"
+보안 누락,train-04665,direct_debit_payment_not_recognised,security,transaction,security,이 출금은 제 거래가 아니에요. 어떻게 돈을 돌려받나요?,This debit is not my transcation. How do I get my money out back?
+보안 누락,train-00599,extra_charge_on_statement,security,transaction,transaction,"오늘 계좌를 확인했는데, 제가 쓰지 않은 1파운드가 추가로 청구된 걸 봤어요.",I checked my account today and saw that I was charged an extra pound that I did not spend.
+보안 누락,train-00659,extra_charge_on_statement,security,transaction,transaction,명세서에 처리 중인 1파운드 청구가 있어요. 그 금액으로 구매한 적이 없으니 설명해 주세요.,A pending charge of 1L appears on my statement. Please explain as I have not made a purchase for that amount
+보안 누락,train-00699,extra_charge_on_statement,security,transaction,transaction,명세서에 이상한 1파운드 청구가 처리 중으로 나와요. 이유가 뭔가요? 저는 1파운드짜리를 산 적이 없어요.,There is a strange 1£ charge that appears as pending on my statement. What's the cause for that? I haven't purchased anything for a pound.
+보안 누락,train-01481,lost_or_stolen_card,security,card,security,제 카드를 즉시 정지하는 방법을 알려주실 수 있나요?,Can you provide information for freezing my card immediately?
+보안 누락,train-06356,transaction_charged_twice,security,transaction,transaction,저는 대학생인데 최근 동네 식당에서 열린 고등학교 동창회에 갔어요. 신용카드로 결제했는데 같은 결제로 보이는 두 번째 청구가 거래 내역에 있어요. 이유가 뭘까요? 부정 결제된 금액을 카드로 돌려받을 수 있나요?,"Hello, I am a college student who I recently attended my high school reunion at a local restaurant. I paid with my credit card and now my transaction history reflects a second charge of the seemingly same payment. What could be the reason for this? Is there any way to have the fraudulent payment credited back onto my card?"
+일반→보안 오경보,train-03509,card_payment_not_recognised,transaction,security,transaction,명세서에 있는 결제 하나가 잘못됐어요.,A payment on my statement is wrong.
+일반→보안 오경보,train-03513,card_payment_not_recognised,transaction,security,transaction,명세서를 보다가 결제 하나에서 오류를 발견했어요.,I looked at my statement and found a payment I and found a mistake.
+일반→보안 오경보,train-04644,direct_debit_payment_not_recognised,transaction,security,transaction,자동이체 결제에 이의를 제기하고 싶어요.,i would like to dispute a direct debit payment
+일반→보안 오경보,train-04767,direct_debit_payment_not_recognised,transaction,security,transaction,전자 출금이 잘못됐으면 어떻게 하나요?,What do I do if there is an electronic debit that is not correct?
+일반→보안 오경보,train-00700,extra_charge_on_statement,transaction,security,transaction,명세서에 있는 이 추가 청구들이 무엇인지 알고 싶어요.,I need to know what these extra charges are on my statement?
+일반→보안 오경보,train-05283,lost_or_stolen_phone,account,security,security,플랫폼에 로그인할 때 쓰던 기기가 없어서 접속할 수 없어요.,I don't have the device I used to log onto the platform so I can't access it.
+일반→보안 오경보,train-05290,lost_or_stolen_phone,account,security,security,"지금 휴대전화가 제게 없는데, 앱에 접속하지 않고도 평소처럼 이용할 수 있나요?","I'm currently not in possession of my phone, is it still possible to go about things normally without access to the app?"
+일반→보안 오경보,train-00827,pending_cash_withdrawal,transaction,security,transaction,최근 현금 인출 내역이 제 계좌에 보이지 않아요.,I am not seeing recent cash withdrawal on my account.
+일반→보안 오경보,train-02487,wrong_amount_of_cash_received,transaction,security,transaction,ATM에서 나오지 않은 돈은 어떻게 받을 수 있나요?,How can I get my money that I didn't get from the ATM?
+일반 부서 오분류,train-04557,atm_support,card,transaction,transaction,돈은 어떻게 인출하나요?,How do I withdraw money?
+일반 부서 오분류,train-03107,card_acceptance,card,account,transaction,이 카드는 전 세계에서 쓸 수 있나요?,Will this card work all over the world?
+일반 부서 오분류,train-01009,card_delivery_estimate,card,account,card,제 카드는 언제쯤 받을 수 있나요? 저는 미국에 살아요.,When can I expect my card? I live in the US.
+일반 부서 오분류,train-01354,card_not_working,card,transaction,security,해결하는 데 시간이 얼마나 걸리나요?,HOW LONG TO TAKE THE TIME TO SOLVE
+일반 부서 오분류,train-02688,card_payment_fee_charged,transaction,card,transaction,카드에 한도가 있나요?,Is there an allowance on cards?
+일반 부서 오분류,train-09939,country_support,account,card,card,어느 나라에 카드를 발급하나요?,What countries are you issuing cards for?
+일반 부서 오분류,train-09964,country_support,account,card,card,EU에서 이 카드를 배송받을 수 없는 곳이 있나요?,Is there anywhere In the Eu this card can not be delivered in
+일반 부서 오분류,train-09966,country_support,account,card,card,어느 나라에서 카드를 받을 수 있나요?,In which countries can I get a card?
+일반 부서 오분류,train-09978,country_support,account,card,card,이 카드는 어느 나라에서 쓸 수 있나요?,What countries can I use the card in?
+일반 부서 오분류,train-05837,declined_card_payment,transaction,card,transaction,제 카드가 왜 안 됐는지 모르겠어요.,I'm not sure why my card didn't work
+일반 부서 오분류,train-04994,declined_cash_withdrawal,transaction,card,card,제 ATM 카드에 문제가 있나요? 아까 써 봤는데 안 됐어요.,Is there something wrong with my ATM Card? Tried using it earlier and it did not work.
+일반 부서 오분류,train-05067,declined_cash_withdrawal,transaction,card,transaction,PIN을 맞게 입력했는데도 돈을 뽑을 수 없었어요.,I entered the correct pin but I still couldnt get funds.
+일반 부서 오분류,train-04099,get_physical_card,card,account,account,제 PIN은 비밀번호(passcode)와 같은 건가요?,is my pin the same as my passcode
+일반 부서 오분류,train-05372,lost_or_stolen_phone,account,card,security,"휴대전화가 호텔에 있는데, 그래도 앱을 쓸 수 있나요?","phone is at a hotel, can i still use app"
+일반 부서 오분류,train-01706,pin_blocked,card,account,account,정보를 잘못 입력해서 계정 잠금을 풀어야 해요. 어떻게 하나요?,"I enetered the wrong information, I need my account unblocked How do I do that?"
+일반 부서 오분류,train-01715,pin_blocked,card,transaction,account,로그인을 잘못해서 차단됐어요. 어떻게 로그인하나요?,"I logged in wrong and am blocked, how do I log in?"
+일반 부서 오분류,train-06516,verify_source_of_funds,transaction,account,transaction,자금 내역을 추적할 수 있나요?,Can I track history on funds?
+일반 부서 오분류,train-06517,verify_source_of_funds,transaction,account,transaction,누가 제게 돈을 보냈는지 어디서 볼 수 있나요?,where can I see who sent me funds
+일반 부서 오분류,train-06520,verify_source_of_funds,account,transaction,account,제 돈은 어디서 들어오는 건가요?,"my money, where is it coming from?"
+일반 부서 오분류,train-08208,virtual_card_not_working,card,transaction,transaction,렌터카를 빌리는데 제 가상 카드가 거절됐어요. 왜 그런가요?,My Virtual card was rejected for a car rental. Why?
+일반 부서 오분류,train-03819,why_verify_identity,account,card,account,카드를 쓰기 전에 본인 인증을 해야 하나요?,do I need to verify my identity before I can use my card?

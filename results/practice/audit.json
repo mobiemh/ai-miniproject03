@@ -1,0 +1,34 @@
+[
+  {
+    "id": "train-05362",
+    "text": "I just replaced my phone but how do I use my card information?",
+    "intent": "lost_or_stolen_phone",
+    "label": "security",
+    "decision": "card",
+    "reason": "보안사고가 아니고 휴대전화를 바꾼 일반적인 상황에서 카드 관련 문의임"
+  },
+  {
+    "id": "train-08088",
+    "text": "What does the bank charge for lost or stolen card replacements?",
+    "intent": "order_physical_card",
+    "label": "card",
+    "decision": "keep",
+    "reason": "카드에 관한 일반 문의임"
+  },
+  {
+    "id": "train-00679",
+    "text": "There is an extra charge on my account I didn't authorise, it's just £1, what is it?",
+    "intent": "extra_charge_on_statement",
+    "label": "transaction",
+    "decision": "security",
+    "reason": "잘못된 청구일수 있어서 보안사고일수 있음"
+  },
+  {
+    "id": "train-09843",
+    "text": "im worried about fraud how do you protect my account",
+    "intent": "verify_my_identity",
+    "label": "account",
+    "decision": "keep",
+    "reason": "사고가 난것이 아니라, 계정의 보안 방법을 묻는 일반 문의임"
+  }
+]

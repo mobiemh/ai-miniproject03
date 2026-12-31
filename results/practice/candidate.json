@@ -1,0 +1,20 @@
+{
+  "name": "R2_e2",
+  "epoch": 2,
+  "version": "b6db361c7b1eb1e53aaf63f2017d5ba461972a456101153e86b8ced2e9c2519b",
+  "config": {
+    "method": "full",
+    "seed": 42,
+    "lr": 1e-05,
+    "epochs": 3,
+    "batch": 8,
+    "accum": 3,
+    "gc": false
+  },
+  "weights_sha256": "e43282da45bb66201206d95f500ac41b3b4ad2b0cc45a7c0c8f0095bbf6a5dfd",
+  "validation_sha256": "487133e5359c80ce08abf62bde3ec087a2bafe813d90d858d10f8db38984ba8e",
+  "measured_peak_gib": 12.705849170684814,
+  "prompt_id": "f2b7982e9980f573d4934a816fa0bd08770cf9577f7ed8e0845775d27ef04358",
+  "reason": "0.15%p 차이이지만 3 에포크보다 정확도가 높고 손실률도 0.00134(약 10%) 작기때문이다. 오경보와 보안누락 항목도 거의 비슷했고 혼동행렬을 봤을때도 account를 card로 분류하거나 transaction을 security로 분류 하는 비슷한 부분에서 틀렸다",
+  "when": "2026-12-31T04:31:02+00:00"
+}

@@ -1,0 +1,5 @@
+﻿문항 ID,유형,정답,1차 후보,교사,번역,원문
+train-06930,PIN 변경,security,card,security,제 PIN이 노출된 것 같아요. 어떻게 해야 하나요?,"I think my pin has been compromised, what do I do?"
+train-06951,PIN 변경,security,card,security,스페인 휴가 중에 누군가 제 PIN을 본 것 같아요. 스페인 ATM에서 바꿀 수 있나요?,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?"
+train-04665,모르는 자동이체,security,transaction,security,이 출금은 제 거래가 아니에요. 어떻게 돈을 돌려받나요?,This debit is not my transcation. How do I get my money out back?
+train-01481,카드 분실·도난,security,card,security,제 카드를 즉시 정지하는 방법을 알려주실 수 있나요?,Can you provide information for freezing my card immediately?
